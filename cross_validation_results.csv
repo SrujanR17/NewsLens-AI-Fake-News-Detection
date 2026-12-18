@@ -1,0 +1,4 @@
+Model,Cross Validation F1
+Logistic Regression,0.9789697489710746
+Naive Bayes,0.9432087586215632
+Passive Aggressive,0.9851807595602463
