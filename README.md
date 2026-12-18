@@ -106,7 +106,7 @@ The model classifies articles based on learned textual patterns. It does not ind
 
 ## Video Demonstration
 
-Link to be added after recording.
+[Watch Project Demonstration](https://drive.google.com/file/d/1ynBN-1QTHihJ2ruz5xGADHG9I5MD4_Cp/view?usp=sharing)
 
 ## Academic Purpose
 
